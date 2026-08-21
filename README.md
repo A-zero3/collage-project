@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🇳🇵 Sadak Sathi — Transit & Community App
 
 Sadak Sathi is a smart travel companion for Kathmandu Valley, helping commuters find bus routes, track public transit in real-time, and report/view community-driven road updates.
@@ -88,3 +89,7 @@ sadak-sathi/
 *   **Live Tracking**: Implement WebSockets for real-time GPS coordinates of transit vehicles.
 *   **Production Build**: Configure Expo Dev Clients for full MapLibre native support.
 *   **Real Auth**: Integrate JWT tokens and secure user registration.
+=======
+# collage-project
+dev rumble 2.o project 
+>>>>>>> 4d02d275d4ebb10255eaa56c299b9693fd6c8363
