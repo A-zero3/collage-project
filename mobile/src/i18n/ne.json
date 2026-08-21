@@ -1,0 +1,134 @@
+{
+    "common": {
+        "loading": "लोड हुँदैछ…",
+        "error": "केही गलत भयो। कृपया फेरि प्रयास गर्नुहोस्।",
+        "retry": "पुनः प्रयास",
+        "search": "खोज्नुहोस्",
+        "cancel": "रद्द गर्नुहोस्",
+        "submit": "पेश गर्नुहोस्",
+        "back": "पछाडि",
+        "save": "सुरक्षित गर्नुहोस्",
+        "close": "बन्द गर्नुहोस्",
+        "ok": "ठीक छ",
+        "yes": "हो",
+        "no": "होइन",
+        "unknown": "थाहा छैन"
+    },
+    "onboarding": {
+        "welcome": "सडक साथीमा स्वागत छ",
+        "tagline": "आफ्नो बस चिन्नुहोस्। सडक जान्नुहोस्। यात्रा योजना बनाउनुहोस्।",
+        "selectLanguage": "आफ्नो भाषा छान्नुहोस्",
+        "english": "English",
+        "nepali": "नेपाली",
+        "continue": "जारी राख्नुहोस्"
+    },
+    "home": {
+        "title": "सडक साथी",
+        "searchPlaceholder": "मार्ग वा बिसौनी खोज्नुहोस्…",
+        "nearbyVehicles": "नजिकका सवारी साधन",
+        "reportIssue": "समस्या रिपोर्ट गर्नुहोस्",
+        "liveMap": "लाइभ नक्सा",
+        "myReports": "मेरा रिपोर्टहरू",
+        "quickAccess": "द्रुत पहुँच",
+        "greeting": "शुभ प्रभात! 🙏",
+        "kathmandu": "काठमाडौं उपत्यका"
+    },
+    "routes": {
+        "title": "मार्गहरू",
+        "searchResults": "खोज परिणाम",
+        "noResults": "\"{{query}}\" को लागि कुनै मार्ग फेला परेन",
+        "stops": "बिसौनीहरू",
+        "fare": "भाडा",
+        "npr": "रुपैयाँ",
+        "stopCount": "{{count}} बिसौनी",
+        "selectRoute": "विवरण हेर्न मार्ग छान्नुहोस्"
+    },
+    "routeDetail": {
+        "title": "मार्ग विवरण",
+        "stops": "यस मार्गका बिसौनीहरू",
+        "vehicles": "यस मार्गका सवारी साधन",
+        "noVehicles": "यस मार्गमा हाल कुनै सवारी साधन छैन",
+        "etaMinutes": "{{minutes}} मिनेट पछि",
+        "etaSeconds": "{{seconds}} सेकेन्ड पछि",
+        "viewOnMap": "नक्सामा हेर्नुहोस्",
+        "stopped": "रोकिएको",
+        "onRoute": "मार्गमा",
+        "offDuty": "सेवाबाहिर"
+    },
+    "vehicleDetail": {
+        "title": "सवारी विवरण",
+        "plate": "नम्बर प्लेट",
+        "route": "मार्ग",
+        "speed": "गति",
+        "kmh": "किमी/घण्टा",
+        "eta": "आगमन समय",
+        "status": "स्थिति",
+        "position": "हालको स्थान",
+        "bearing": "दिशा",
+        "degrees": "°"
+    },
+    "map": {
+        "title": "लाइभ नक्सा",
+        "vehicles": "सवारी साधन",
+        "traffic": "ट्राफिक / समस्या",
+        "myLocation": "मेरो स्थान",
+        "layers": "नक्सा तहरू",
+        "showVehicles": "सवारी देखाउनुहोस्",
+        "showTraffic": "ट्राफिक देखाउनुहोस्",
+        "loadingMap": "नक्सा लोड हुँदैछ…",
+        "locationPermission": "तपाईँको स्थान देखाउन स्थान अनुमति आवश्यक छ।"
+    },
+    "report": {
+        "title": "समस्या रिपोर्ट गर्नुहोस्",
+        "category": "समस्याको प्रकार",
+        "description": "विवरण",
+        "descriptionPlaceholder": "समस्याको विस्तृत विवरण लेख्नुहोस्…",
+        "location": "स्थान",
+        "locationAuto": "तपाईँको हालको GPS स्थान प्रयोग गरिँदैछ",
+        "photo": "फोटो (ऐच्छिक)",
+        "addPhoto": "फोटो थप्नुहोस्",
+        "removePhoto": "फोटो हटाउनुहोस्",
+        "submitSuccess": "रिपोर्ट सफलतापूर्वक पेश गरियो!",
+        "submitError": "रिपोर्ट पेश गर्न असफल। कृपया फेरि प्रयास गर्नुहोस्।",
+        "categories": {
+            "congestion": "ट्राफिक जाम",
+            "accident": "दुर्घटना",
+            "road_damage": "सडक क्षति",
+            "construction": "निर्माण कार्य",
+            "flooding": "जलजमाव"
+        }
+    },
+    "myReports": {
+        "title": "मेरा रिपोर्टहरू",
+        "empty": "तपाईँले अझसम्म कुनै रिपोर्ट पेश गर्नुभएको छैन।",
+        "reportIssue": "समस्या रिपोर्ट गर्नुहोस्",
+        "status": {
+            "pending": "विचाराधीन",
+            "verified": "प्रमाणित",
+            "rejected": "अस्वीकृत"
+        }
+    },
+    "settings": {
+        "title": "सेटिङ",
+        "language": "भाषा",
+        "about": "बारेमा",
+        "version": "संस्करण",
+        "appName": "सडक साथी",
+        "phase": "चरण: १ (ढाँचा)",
+        "english": "English",
+        "nepali": "नेपाली",
+        "madeIn": "नेपालको लागि ❤️ सहित बनाइएको"
+    },
+    "traffic": {
+        "congestion": "ट्राफिक जाम",
+        "accident": "दुर्घटना",
+        "road_damage": "सडक क्षति",
+        "construction": "निर्माण कार्य",
+        "flooding": "जलजमाव",
+        "severity": {
+            "low": "कम",
+            "medium": "मध्यम",
+            "high": "उच्च"
+        }
+    }
+}

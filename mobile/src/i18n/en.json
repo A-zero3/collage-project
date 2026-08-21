@@ -1,0 +1,159 @@
+{
+    "common": {
+        "loading": "Loading…",
+        "error": "Something went wrong. Please try again.",
+        "retry": "Retry",
+        "search": "Search",
+        "cancel": "Cancel",
+        "submit": "Submit",
+        "back": "Back",
+        "save": "Save",
+        "close": "Close",
+        "ok": "OK",
+        "yes": "Yes",
+        "no": "No",
+        "unknown": "Unknown"
+    },
+    "onboarding": {
+        "welcome": "Welcome to Sadak Sathi",
+        "tagline": "Know your bus. Know your road. Plan your journey.",
+        "selectLanguage": "Select your language",
+        "english": "English",
+        "nepali": "नेपाली",
+        "continue": "Continue"
+    },
+    "home": {
+        "title": "Sadak Sathi",
+        "searchPlaceholder": "Search routes, stops, bus numbers...",
+        "nearbyVehicles": "Nearby Vehicles",
+        "reportIssue": "Report Issue",
+        "liveMap": "Live Map",
+        "myReports": "My Reports",
+        "quickAccess": "Quick Access",
+        "greeting": "Good morning! 🙏",
+        "kathmandu": "Kathmandu Valley",
+        "heroTitle": "Where are you going today?",
+        "liveTrafficMap": "LIVE TRAFFIC MAP",
+        "viewLiveMap": "View Live Map ›",
+        "findRoute": "Find Route",
+        "updates": "Updates",
+        "saved": "Saved",
+        "recentUpdates": "Recent Updates",
+        "seeAll": "See All"
+    },
+    "routes": {
+        "title": "Routes",
+        "searchResults": "Search Results",
+        "noResults": "No routes found for \"{{query}}\"",
+        "stops": "Stops",
+        "fare": "Fare",
+        "npr": "NPR",
+        "stopCount": "{{count}} stops",
+        "selectRoute": "Select a route to see details"
+    },
+    "routeDetail": {
+        "title": "Route Detail",
+        "stops": "Stops on this route",
+        "vehicles": "Vehicles on this route",
+        "noVehicles": "No vehicles currently on this route",
+        "etaMinutes": "{{minutes}} min away",
+        "etaSeconds": "{{seconds}} sec away",
+        "viewOnMap": "View on Map",
+        "stopped": "Stopped",
+        "onRoute": "On Route",
+        "offDuty": "Off Duty"
+    },
+    "vehicleDetail": {
+        "title": "Vehicle Detail",
+        "plate": "Plate Number",
+        "route": "Route",
+        "speed": "Speed",
+        "kmh": "km/h",
+        "eta": "ETA",
+        "status": "Status",
+        "position": "Current Position",
+        "bearing": "Bearing",
+        "degrees": "°"
+    },
+    "map": {
+        "title": "Live Map",
+        "vehicles": "Vehicles",
+        "traffic": "Traffic / Issues",
+        "myLocation": "My Location",
+        "layers": "Map Layers",
+        "showVehicles": "Show Vehicles",
+        "showTraffic": "Show Traffic",
+        "loadingMap": "Loading map…",
+        "locationPermission": "Location permission needed to show your position."
+    },
+    "report": {
+        "title": "Report an Issue",
+        "category": "Issue Category",
+        "description": "Description",
+        "descriptionPlaceholder": "Describe the issue in detail…",
+        "location": "Location",
+        "locationAuto": "Using your current GPS location",
+        "photo": "Photo (optional)",
+        "addPhoto": "Add Photo",
+        "removePhoto": "Remove Photo",
+        "submitSuccess": "Report submitted successfully!",
+        "submitError": "Failed to submit report. Please try again.",
+        "categories": {
+            "congestion": "Congestion",
+            "accident": "Accident",
+            "road_damage": "Road Damage",
+            "construction": "Construction",
+            "flooding": "Flooding"
+        }
+    },
+    "myReports": {
+        "title": "My Reports",
+        "empty": "You haven't submitted any reports yet.",
+        "reportIssue": "Report an Issue",
+        "status": {
+            "pending": "Pending",
+            "verified": "Verified",
+            "rejected": "Rejected"
+        }
+    },
+    "settings": {
+        "title": "Settings",
+        "language": "Language",
+        "about": "About",
+        "version": "Version",
+        "appName": "Sadak Sathi",
+        "phase": "Phase: 1 (Scaffold)",
+        "english": "English",
+        "nepali": "Nepali (नेपाली)",
+        "madeIn": "Made with ❤️ for Nepal"
+    },
+    "traffic": {
+        "congestion": "Congestion",
+        "accident": "Accident",
+        "road_damage": "Road Damage",
+        "construction": "Construction",
+        "flooding": "Flooding",
+        "severity": {
+            "low": "Low",
+            "medium": "Medium",
+            "high": "High"
+        }
+    },
+    "events": {
+        "title": "Events & Updates",
+        "trafficAlert": "Traffic Alert"
+    },
+    "profile": {
+        "title": "Profile",
+        "memberSince": "Member since {{date}}",
+        "myTrips": "My Trips",
+        "reports": "Reports",
+        "commPosts": "Comm. Posts",
+        "myPosts": "My Posts",
+        "myReports": "My Reports",
+        "savedRoutes": "Saved Routes",
+        "settings": "Settings",
+        "aboutUs": "About Us",
+        "logout": "Log Out"
+    }
+}

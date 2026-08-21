@@ -1,0 +1,43 @@
+{
+  "expo": {
+    "name": "Sadak Sathi",
+    "slug": "sadak-sathi",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#1A56DB"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.sadaksathi.citizen",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Sadak Sathi uses your location to show nearby buses and auto-fill your report location.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "Sadak Sathi uses your location to show nearby buses."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#1A56DB"
+      },
+      "package": "com.sadaksathi.citizen",
+      "permissions": ["ACCESS_FINE_LOCATION", "ACCESS_COARSE_LOCATION"]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Sadak Sathi needs location access to show nearby buses."
+        }
+      ]
+    ]
+  }
+}
